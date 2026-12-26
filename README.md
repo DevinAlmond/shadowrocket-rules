@@ -6,7 +6,7 @@ Sanitized, credential-free Shadowrocket `RULE-SET` `.list` files used by a slim 
 
 ## Rule-Set Files & Recommended Order
 
-Add these rules **in this exact order** (after Tailscale, `DOMAIN,raw.githubusercontent.com,DEFAULT`, bootstrap/local private rules, and selective QUIC reject rules, and before `GEOIP,private` / `GEOIP,CN` / `FINAL`):
+Add these rules **in this exact order** (after Tailscale, `DOMAIN,cdn.jsdelivr.net,DIRECT`, bootstrap/local private rules, and selective QUIC reject rules, and before `GEOIP,private` / `GEOIP,CN` / `FINAL`):
 
 | Order | File | Suggested Policy | Options | Purpose |
 | --- | --- | --- | --- | --- |
@@ -21,11 +21,11 @@ Add these rules **in this exact order** (after Tailscale, `DOMAIN,raw.githubuser
 ## Shadowrocket Snippet
 
 ```ini
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/telegram.list,TELEGRAM,no-resolve
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/google-static.list,DEFAULT
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/chain.list,CHAIN
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/apple-proxy.list,DEFAULT
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/fast.list,RELAY
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/direct.list,DIRECT,no-resolve
-RULE-SET,https://raw.githubusercontent.com/DevinAlmond/shadowrocket-rules/main/rules/proxy.list,DEFAULT,no-resolve
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/telegram.list,TELEGRAM,no-resolve
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/google-static.list,DEFAULT
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/chain.list,CHAIN
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/apple-proxy.list,DEFAULT
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/fast.list,RELAY
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/direct.list,DIRECT,no-resolve
+RULE-SET,https://cdn.jsdelivr.net/gh/DevinAlmond/shadowrocket-rules@main/rules/proxy.list,DEFAULT,no-resolve
 ```

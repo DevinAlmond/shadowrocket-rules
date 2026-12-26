@@ -1,0 +1,12 @@
+# fast.list — Policy: RELAY (Bandwidth-heavy media/social)
+# Rules: 10 (sanitized, no credentials, no private domains)
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,imgur.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,redd.it
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,x.com

@@ -1,0 +1,17 @@
+# apple-proxy.list — Policy: DEFAULT (Apple proxy exceptions; must precede direct.list)
+# Rules: 15 (sanitized, no credentials, no private domains)
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apps.apple.com
+DOMAIN,cvws.icloud-content.com
+DOMAIN,developer.apple.com
+DOMAIN,gs-loc.apple.com
+DOMAIN,news-edge.apple.com
+DOMAIN,news-events.apple.com
+DOMAIN,news.iadsdk.apple.com
+DOMAIN,ocsp.apple.com
+DOMAIN,sandbox.itunes.apple.com
+DOMAIN,testflight.apple.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,blobstore.apple.com

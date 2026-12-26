@@ -1,0 +1,14 @@
+# google-static.list — Policy: DEFAULT (Google static CDN & ads/analytics)
+# Rules: 12 (sanitized, no credentials, no private domains)
+DOMAIN,ajax.googleapis.com
+DOMAIN,fonts.googleapis.com
+DOMAIN,fonts.gstatic.com
+DOMAIN-SUFFIX,ads.google.com
+DOMAIN-SUFFIX,afd.l.google.com
+DOMAIN-SUFFIX,mobileads.google.com
+DOMAIN-SUFFIX,pagead-tpc.l.google.com
+DOMAIN-SUFFIX,pagead.google.com
+DOMAIN-SUFFIX,pagead.l.google.com
+DOMAIN-SUFFIX,partnerad.l.google.com
+DOMAIN-SUFFIX,ssl-google-analytics.l.google.com
+DOMAIN-SUFFIX,www-google-analytics.l.google.com

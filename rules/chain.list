@@ -1,5 +1,5 @@
 # chain.list — Policy: CHAIN (AI services, Google core/auth, Bitwarden)
-# Rules: 121 (sanitized, no credentials, no private domains)
+# Rules: 123 (sanitized, no credentials, no private domains)
 DOMAIN,accounts.google.com
 DOMAIN,aistudio.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -82,8 +82,10 @@ DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
